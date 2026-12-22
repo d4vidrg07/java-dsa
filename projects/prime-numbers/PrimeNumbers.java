@@ -1,9 +1,7 @@
-//almanaque ; code
 import java.util.Scanner;
 
-public class Solution {
-    //Write isPrime here
-    
+public class PrimeNumbers {
+
         public static boolean isPrime(int n) {
             if (n==1) return false;
             if (n == 2) return true;
@@ -13,8 +11,7 @@ public class Solution {
             }
             return true;
         }
-            
-        //Write countPrimes here
+
         public static int countPrimes (int n) {
             int count = 0;
             for (int i=1; i < n; i++) {
@@ -25,7 +22,7 @@ public class Solution {
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
-        System.out.print("Introduzca un número entero: ");
+        System.out.print("Enter an integer: ");
         int n = scanner.nextInt();
         scanner.close();
         System.out.println("" + n + " is prime? " + isPrime(n));
