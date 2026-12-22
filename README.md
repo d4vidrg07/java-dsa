@@ -68,5 +68,6 @@ These are bugs in my own exercises. Each one has a disabled test that describes 
 
 ## Notes
 
+- The exercises are mine. The tests, the stand-in classes and the CI setup were prepared with the help of AI.
 - `ContainerBase`, `BaseContainer`, `Client`, `Loan` and `Task` in the linked list projects, and `Tools` and `SMSTools`, are minimal stand-ins. The original helper classes were provided by the course and are not published here.
 - `IsPalindrome` and `PrimeNumbers` were written for an online judge.
