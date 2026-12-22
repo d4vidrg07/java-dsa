@@ -12,7 +12,7 @@ if [ -z "${JUNIT_JAR:-}" ]; then
     JUNIT_JAR=".lib/junit-platform-console-standalone-$JUNIT_VERSION.jar"
     if [ ! -f "$JUNIT_JAR" ]; then
         mkdir -p .lib
-        curl -fsSL -o "$JUNIT_JAR.part" "https://repo1.maven.org/maven2/org/junit/platform/junit-platform-console-standalone/$JUNIT_VERSION/junit-platform-console-standalone-$JUNIT_VERSION.jar"
+        curl -fsSL --retry 5 --retry-delay 10 --retry-all-errors -o "$JUNIT_JAR.part" "https://repo1.maven.org/maven2/org/junit/platform/junit-platform-console-standalone/$JUNIT_VERSION/junit-platform-console-standalone-$JUNIT_VERSION.jar"
         mv "$JUNIT_JAR.part" "$JUNIT_JAR"
     fi
 fi
