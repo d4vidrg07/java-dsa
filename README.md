@@ -6,7 +6,7 @@ Java exercises from my Computer Engineering degree at ULPGC (University of Las P
 
 Each folder is an independent program with its own tests.
 
-### Linked data structures
+### Linked data structures (my exercises)
 
 | Project | What it does |
 |---|---|
@@ -16,7 +16,18 @@ Each folder is an independent program with its own tests.
 | [`task-list`](projects/task-list) | Task list with completion and time tracking (time spent and time left). |
 | [`interest-group`](projects/interest-group) | Group of members: add, remove, membership check and union of two groups. |
 
-### Object-oriented programming
+### Basics (my exercises)
+
+| Project | What it does |
+|---|---|
+| [`palindrome`](projects/palindrome) | Checks whether an integer is a palindrome without converting it to a string. |
+| [`prime-numbers`](projects/prime-numbers) | Primality test and prime counter. |
+
+### Study implementations, written with AI
+
+I used these programs to study for my Programming Technologies course. The code was written with the help of AI, so they are kept apart from my own exercises.
+
+#### Object-oriented programming
 
 | Project | What it does |
 |---|---|
@@ -26,7 +37,7 @@ Each folder is an independent program with its own tests.
 | [`messenger`](projects/messenger) | Contacts and nested groups that receive messages, without repeated members or cycles. |
 | [`org-chart`](projects/org-chart) | Company chart with people and nested sections: recursive hours, sorting and removal by name. |
 
-### Concurrency
+#### Concurrency
 
 Three simulations built on monitors (`synchronized`, `wait` and `notifyAll`).
 
@@ -35,13 +46,6 @@ Three simulations built on monitors (`synchronized`, `wait` and `notifyAll`).
 | [`computing-service`](projects/concurrency/computing-service) | Clients reserve CPU time and memory; requests that can never be served are rejected. |
 | [`golf-club`](projects/concurrency/golf-club) | Players share a limited number of balls and sticks. |
 | [`process-monitor`](projects/concurrency/process-monitor) | Limits how many images are rescaled and resized at the same time, reserving both processes atomically to avoid deadlock. |
-
-### Basics
-
-| Project | What it does |
-|---|---|
-| [`palindrome`](projects/palindrome) | Checks whether an integer is a palindrome without converting it to a string. |
-| [`prime-numbers`](projects/prime-numbers) | Primality test and prime counter. |
 
 ## Running
 
@@ -60,7 +64,7 @@ GitHub Actions runs the same script on every pull request.
 
 ## Known issues
 
-These are bugs in my own exercises. Each one has a disabled test that describes the expected behaviour.
+Each one has a disabled test that describes the expected behaviour.
 
 - `task-list`: `taskCompleted` adds the duration of the wrong task when the position is not 0, and `getTask` fails for positions far beyond the end.
 - `prime-numbers`: zero and negative numbers are reported as primes.
@@ -68,6 +72,6 @@ These are bugs in my own exercises. Each one has a disabled test that describes 
 
 ## Notes
 
-- The exercises are mine. The tests, the stand-in classes and the CI setup were prepared with the help of AI.
+- The tests, the stand-in classes and the CI setup of every project were prepared with the help of AI.
 - `ContainerBase`, `BaseContainer`, `Client`, `Loan` and `Task` in the linked list projects, and `Tools` and `SMSTools`, are minimal stand-ins. The original helper classes were provided by the course and are not published here.
 - `IsPalindrome` and `PrimeNumbers` were written for an online judge.
