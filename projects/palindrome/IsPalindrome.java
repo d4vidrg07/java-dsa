@@ -1,22 +1,21 @@
-//almanaque ; code
 import java.util.Scanner;
 
-public class Solution {
-    
+public class IsPalindrome {
+
     public static boolean isPalindrome(int n) {
         if (n < 0) return false;
-        
+
         int original = n;
-        int invertido = 0;
-        int numTemporal = n;
-        
-        while (numTemporal != 0) {
-            int digito = numTemporal % 10;
-            invertido = (invertido * 10) + digito;
-            numTemporal /= 10;
+        int reversed = 0;
+        int remaining = n;
+
+        while (remaining != 0) {
+            int digit = remaining % 10;
+            reversed = (reversed * 10) + digit;
+            remaining /= 10;
         }
-        
-        return original == invertido;
+
+        return original == reversed;
     }
 
     public static int countPalindromes(int n) {
