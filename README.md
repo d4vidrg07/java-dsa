@@ -23,11 +23,7 @@ Each folder is an independent program with its own tests.
 | [`palindrome`](projects/palindrome) | Checks whether an integer is a palindrome without converting it to a string. |
 | [`prime-numbers`](projects/prime-numbers) | Primality test and prime counter. |
 
-### Study implementations, written with AI
-
-I used these programs to study for my Programming Technologies course. The code was written with the help of AI, so they are kept apart from my own exercises.
-
-#### Object-oriented programming
+### Object-oriented programming (my exercises)
 
 | Project | What it does |
 |---|---|
@@ -37,7 +33,7 @@ I used these programs to study for my Programming Technologies course. The code 
 | [`messenger`](projects/messenger) | Contacts and nested groups that receive messages, without repeated members or cycles. |
 | [`org-chart`](projects/org-chart) | Company chart with people and nested sections: recursive hours, sorting and removal by name. |
 
-#### Concurrency
+### Concurrency (my exercises)
 
 Three simulations built on monitors (`synchronized`, `wait` and `notifyAll`).
 
