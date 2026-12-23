@@ -1,12 +1,12 @@
-# Java: Data Structures, OOP and Concurrency
+# Java exercises
 
-Java exercises from my Computer Engineering degree at ULPGC (University of Las Palmas de Gran Canaria). Many of the linked list programs are the Java counterparts of the ones in my [Python repository](https://github.com/d4vidrg07/Python).
+Java exercises from my Computer Engineering degree at ULPGC (University of Las Palmas de Gran Canaria). Some of the linked list ones are also in my [Python repository](https://github.com/d4vidrg07/Python).
 
 ## Contents (`projects/`)
 
 Each folder is an independent program with its own tests.
 
-### Linked data structures (my exercises)
+### Linked lists
 
 | Project | What it does |
 |---|---|
@@ -16,14 +16,14 @@ Each folder is an independent program with its own tests.
 | [`task-list`](projects/task-list) | Task list with completion and time tracking (time spent and time left). |
 | [`interest-group`](projects/interest-group) | Group of members: add, remove, membership check and union of two groups. |
 
-### Basics (my exercises)
+### Basics
 
 | Project | What it does |
 |---|---|
 | [`palindrome`](projects/palindrome) | Checks whether an integer is a palindrome without converting it to a string. |
 | [`prime-numbers`](projects/prime-numbers) | Primality test and prime counter. |
 
-### Object-oriented programming (my exercises)
+### Object-oriented programming
 
 | Project | What it does |
 |---|---|
@@ -33,7 +33,7 @@ Each folder is an independent program with its own tests.
 | [`messenger`](projects/messenger) | Contacts and nested groups that receive messages, without repeated members or cycles. |
 | [`org-chart`](projects/org-chart) | Company chart with people and nested sections: recursive hours, sorting and removal by name. |
 
-### Concurrency (my exercises)
+### Concurrency
 
 Three simulations built on monitors (`synchronized`, `wait` and `notifyAll`).
 
@@ -68,6 +68,6 @@ Each one has a disabled test that describes the expected behaviour.
 
 ## Notes
 
-- The tests, the stand-in classes and the CI setup of every project were prepared with the help of AI.
+- The exercises are mine. The tests, the stand-in classes and the CI setup of every project were prepared with the help of AI.
 - `ContainerBase`, `BaseContainer`, `Client`, `Loan` and `Task` in the linked list projects, and `Tools` and `SMSTools`, are minimal stand-ins. The original helper classes were provided by the course and are not published here.
 - `IsPalindrome` and `PrimeNumbers` were written for an online judge.
