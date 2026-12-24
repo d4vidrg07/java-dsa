@@ -6,6 +6,16 @@ Java exercises from my Computer Engineering degree at ULPGC (University of Las P
 
 Each folder is an independent program with its own tests.
 
+### Concurrency
+
+Three simulations built on monitors (`synchronized`, `wait` and `notifyAll`).
+
+| Project | What it does |
+|---|---|
+| [`computing-service`](projects/concurrency/computing-service) | Clients reserve CPU time and memory; requests that can never be served are rejected. |
+| [`golf-club`](projects/concurrency/golf-club) | Players share a limited number of balls and sticks. |
+| [`process-monitor`](projects/concurrency/process-monitor) | Limits how many images are rescaled and resized at the same time, reserving both processes atomically to avoid deadlock. |
+
 ### Linked lists
 
 | Project | What it does |
@@ -33,16 +43,6 @@ Each folder is an independent program with its own tests.
 | [`messenger`](projects/messenger) | Contacts and nested groups that receive messages, without repeated members or cycles. |
 | [`org-chart`](projects/org-chart) | Company chart with people and nested sections: recursive hours, sorting and removal by name. |
 
-### Concurrency
-
-Three simulations built on monitors (`synchronized`, `wait` and `notifyAll`).
-
-| Project | What it does |
-|---|---|
-| [`computing-service`](projects/concurrency/computing-service) | Clients reserve CPU time and memory; requests that can never be served are rejected. |
-| [`golf-club`](projects/concurrency/golf-club) | Players share a limited number of balls and sticks. |
-| [`process-monitor`](projects/concurrency/process-monitor) | Limits how many images are rescaled and resized at the same time, reserving both processes atomically to avoid deadlock. |
-
 ## Running
 
 Java 17 or later. To run a program that has a `main`, for example:
@@ -50,6 +50,17 @@ Java 17 or later. To run a program that has a `main`, for example:
     cd projects/file-system
     javac -d build *.java
     java -cp build UseFileSystem
+
+It prints each check next to the value it should have. The last lines are:
+
+    Nodes sorted by owner and name:
+    	 - file:[alice] - fileB.txt
+    	 - file:[alice] - fileC.txt
+    	 - file:[bob] - fileA.txt
+
+    - total directory size (expected 38): 38
+
+The concurrency programs start with `java -cp build Simulator`.
 
 To compile and test every project (JUnit 5 is downloaded the first time):
 
